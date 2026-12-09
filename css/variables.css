@@ -1,0 +1,17 @@
+:root {
+  --bg-main: #0d0f12;
+  --bg-card: #16191f;
+  --bg-card-hover: #1e222a;
+  --border-color: #262b34;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #8b95a5;
+
+  --accent: #10b981;        /* สีเขียวมรกต สื่อถึงความนิ่งและวินัย */
+  --accent-dim: rgba(16, 185, 129, 0.15);
+  --danger: #ef4444;
+
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
