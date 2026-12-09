@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MONK MODE — Discipline Tracker</title>
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/layout.css" />
+  <link rel="stylesheet" href="css/components.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- ส่วนหัวแสดงสถานะภาพรวม -->
+    <header class="app-header">
+      <div>
+        <span class="badge" id="day-counter">DAY 1 / 30</span>
+        <h1>MONK MODE</h1>
+        <p class="subtitle" id="current-date-label">กำลังโหลดวันที่...</p>
+      </div>
+      <div class="streak-box">
+        <span class="streak-number" id="streak-count">0</span>
+        <span class="streak-label">STREAK</span>
+      </div>
+    </header>
+
+    <!-- แถบสลับหน้าแต่ละระบบ -->
+    <nav class="tab-nav">
+      <button class="tab-btn active" data-target="view-checklist">กิจวัตรวันนี้</button>
+      <button class="tab-btn" data-target="view-calendar">ปฏิทิน</button>
+      <button class="tab-btn" data-target="view-timer">โฟกัส</button>
+    </nav>
+
+    <!-- หน้า 1: ระบบติ๊กถูก (Phase 1 พร้อมใช้งาน) -->
+    <main id="view-checklist" class="view-section active">
+      <div class="card progress-card">
+        <div class="progress-header">
+          <span>ความสำเร็จวันนี้</span>
+          <strong id="progress-text">0%</strong>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-bar" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- รายการกฎเหล็กจะถูกสร้างโดย js/modules/checklist.js -->
+      <div id="checklist-container" class="checklist-list"></div>
+
+      <!-- ฟอร์มเพิ่มรายการใหม่ -->
+      <form id="add-habit-form" class="add-habit-form">
+        <input type="text" id="new-habit-input" placeholder="+ เพิ่มกฎเหล็กข้อใหม่..." required />
+        <select id="new-habit-category">
+          <option value="discipline">วินัย</option>
+          <option value="focus">โฟกัส/เรียน</option>
+          <option value="health">สุขภาพ</option>
+        </select>
+        <button type="submit" class="btn-primary">เพิ่ม</button>
+      </form>
+    </main>
+
+    <!-- หน้า 2: พื้นที่รออัปเดต Phase 2 -->
+    <section id="view-calendar" class="view-section">
+      <div class="card empty-state">
+        <h3>ระบบปฏิทิน & Heatmap</h3>
+        <p>พื้นที่สำหรับเชื่อมต่อ <code>js/modules/calendar.js</code> ใน Phase 2</p>
+      </div>
+    </section>
+
+    <!-- หน้า 3: พื้นที่รออัปเดต Phase 3 -->
+    <section id="view-timer" class="view-section">
+      <div class="card empty-state">
+        <h3>Deep Work Timer</h3>
+        <p>พื้นที่สำหรับเชื่อมต่อ <code>js/modules/timer.js</code> ใน Phase 3</p>
+      </div>
+    </section>
+  </div>
+
+  <!-- โหลดไฟล์ควบคุมหลักแบบ ES6 Module -->
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
