@@ -1,17 +1,28 @@
 :root {
-  --bg-main: #0d0f12;
-  --bg-card: #16191f;
-  --bg-card-hover: #1e222a;
-  --border-color: #262b34;
+  --bg-base: #07080a;
+  --bg-surface: #0e1015;
+  --bg-surface-elevated: #151820;
+  --bg-surface-hover: #1b1f29;
 
-  --text-primary: #f1f5f9;
-  --text-secondary: #8b95a5;
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --highlight-top: inset 0 1px 0 rgba(255, 255, 255, 0.06);
 
-  --accent: #10b981;        /* สีเขียวมรกต สื่อถึงความนิ่งและวินัย */
-  --accent-dim: rgba(16, 185, 129, 0.15);
+  --text-primary: #f8fafc;
+  --text-secondary: #8a94a6;
+  --text-muted: #525b6d;
+
+  /* สีหลัก: ขาวคมตัดกับทองอำพัน (Ember) และเขียวมรกตเมื่อเสร็จ */
+  --ember: #f59e0b;
+  --ember-glow: rgba(245, 158, 11, 0.18);
+  --success: #10b981;
+  --success-dim: rgba(16, 185, 129, 0.12);
   --danger: #ef4444;
 
+  --radius-lg: 18px;
   --radius-md: 12px;
   --radius-sm: 8px;
-  --font-sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  --font-sans: 'IBM Plex Sans Thai', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
